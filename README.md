@@ -1,5 +1,9 @@
 # UrbanBlade · Terraform
 
+> **Proyecto finalizado (diciembre de 2026).** UrbanBlade concluyó como proyecto académico tras un año de trabajo.
+> El repositorio se conserva como referencia: ya no recibe desarrollo ni mantenimiento, y los servicios
+> en la nube pueden no estar disponibles.
+
 [![Validación](https://github.com/al140605/barberterraform/actions/workflows/terraform.yml/badge.svg?branch=main)](https://github.com/al140605/barberterraform/actions/workflows/terraform.yml)
 
 Infraestructura como código para UrbanBlade en **AWS y MongoDB Atlas**. El repositorio
